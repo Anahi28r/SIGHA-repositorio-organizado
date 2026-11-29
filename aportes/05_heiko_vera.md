@@ -44,3 +44,28 @@ Propongo un ServicioConsulta que reciba un objeto de consulta y utilice su méto
 
 Mis ideas se complementan con las de los demás integrantes. Cuando dos propuestas se refieran a la misma clase u operación, las revisaremos juntas para acordar un solo diseño y evitar duplicaciones. Después podremos desarrollar y comprobar los cambios que adoptemos.
 
+TEMA 1: PRINCIPIOS SOLID
+
+Aporte general:
+Desde mi perspectiva, los principios SOLID son una herramienta fundamental para desarrollar software flexible y adaptable. Su utilización permite que los componentes del sistema sean más independientes y facilita la incorporación de nuevas tecnologías sin tener que reconstruir completamente el programa.
+
+Aporte específico: Inversión de dependencias (DIP)
+Este principio establece que los componentes de alto y bajo nivel deben depender de abstracciones, en lugar de depender directamente de implementaciones concretas.
+
+Aplicación en SIGHA:
+Propongo utilizar una abstracción para gestionar el almacenamiento de los horarios académicos. Esto permitirá trabajar inicialmente con archivos y posteriormente incorporar una base de datos sin modificar la lógica principal del sistema.
+
+TEMA 2: PATRONES DE COMPORTAMIENTO
+
+Aporte general:
+Los patrones de comportamiento proporcionan alternativas para resolver problemas relacionados con la interacción, el acceso a la información y la ejecución de procesos dentro de un sistema. Considero que su aplicación ayuda a reducir la complejidad del código y permite reutilizar soluciones en diferentes funcionalidades.
+
+Aporte específico: Iterator (Iterador)
+Este patrón permite recorrer los elementos de una colección sin necesidad de conocer directamente su estructura interna o la manera en que se encuentran almacenados.
+
+Aplicación en SIGHA:
+Propongo utilizar este patrón para recorrer y consultar las colecciones de horarios académicos. Esto facilitará la presentación de los horarios correspondientes a docentes, estudiantes y aulas, manteniendo las operaciones de consulta independientes de la estructura de almacenamiento.
+
+
+
+
