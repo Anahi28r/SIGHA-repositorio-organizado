@@ -40,6 +40,24 @@ Propongo estudiar Persona como clase abstracta y exigir una operación consultar
 
 Propongo llamar consultar_horario() tanto sobre un docente como sobre un estudiante. El docente obtendría sus clases y el estudiante las de su curso. Comprobaría ambos resultados con la misma colección de horarios. Cada clase implementaría su propio comportamiento, siguiendo la operación común definida para las personas.
 
+## PRINCIPIOS SOLID
+Considero que los principios SOLID contribuyen a mejorar la calidad del software porque permiten organizar las funcionalidades de acuerdo con las necesidades del sistema. También ayudan a evitar clases demasiado extensas, métodos innecesarios y dependencias que pueden dificultar el mantenimiento del proyecto.
+
+## Aporte: Segregación de interfaces (ISP)
+Este principio propone utilizar interfaces pequeñas y específicas, evitando que las clases estén obligadas a implementar métodos que no necesitan.
+
+## Aplicación en SIGHA:
+Mi propuesta consiste en separar las operaciones según el tipo de usuario. Por ejemplo, los estudiantes tendrán funciones para consultar sus horarios, mientras que los administradores tendrán funciones para registrar, modificar y eliminar horarios, además de asignar aulas. Esto permitirá mantener una estructura más clara y adecuada para cada usuario.
+
+## PATRONES DE DISEÑO
+Considero que los patrones de comportamiento permiten desarrollar sistemas más organizados al establecer cómo deben interactuar los objetos y cómo se ejecutarán las diferentes operaciones. Su aplicación facilita el mantenimiento del código y ayuda a evitar que una sola clase controle todos los procesos del programa.
+
+## Aporte: Command (Comando)
+Este patrón convierte una solicitud u operación en un objeto independiente que contiene la información necesaria para ejecutar una determinada acción.
+
+## Aplicación en SIGHA:
+Mi propuesta consiste en representar las acciones de registrar, modificar y eliminar horarios mediante comandos independientes. Esto permitirá organizar mejor las operaciones y, posteriormente, incorporar un historial de modificaciones o una función para deshacer determinados cambios.
+
 ## Relación con el trabajo del grupo
 
 Mis ideas se complementan con las de los demás integrantes. Cuando dos propuestas se refieran a la misma clase u operación, las revisaremos juntas para acordar un solo diseño y evitar duplicaciones. Después podremos desarrollar y comprobar los cambios que adoptemos.
