@@ -40,7 +40,7 @@ Propongo estudiar Persona como clase abstracta y exigir una operación consultar
 
 Propongo llamar consultar_horario() tanto sobre un docente como sobre un estudiante. El docente obtendría sus clases y el estudiante las de su curso. Comprobaría ambos resultados con la misma colección de horarios. Cada clase implementaría su propio comportamiento, siguiendo la operación común definida para las personas.
 
-## PRINCIPIOS SOLID
+## Principios SOLID
 Considero que los principios SOLID contribuyen a mejorar la calidad del software porque permiten organizar las funcionalidades de acuerdo con las necesidades del sistema. También ayudan a evitar clases demasiado extensas, métodos innecesarios y dependencias que pueden dificultar el mantenimiento del proyecto.
 
 ## Aporte: Segregación de interfaces (ISP)
@@ -49,7 +49,7 @@ Este principio propone utilizar interfaces pequeñas y específicas, evitando qu
 ## Aplicación en SIGHA:
 Mi propuesta consiste en separar las operaciones según el tipo de usuario. Por ejemplo, los estudiantes tendrán funciones para consultar sus horarios, mientras que los administradores tendrán funciones para registrar, modificar y eliminar horarios, además de asignar aulas. Esto permitirá mantener una estructura más clara y adecuada para cada usuario.
 
-## PATRONES DE DISEÑO
+## Patrones de comportamiento
 Considero que los patrones de comportamiento permiten desarrollar sistemas más organizados al establecer cómo deben interactuar los objetos y cómo se ejecutarán las diferentes operaciones. Su aplicación facilita el mantenimiento del código y ayuda a evitar que una sola clase controle todos los procesos del programa.
 
 ## Aporte: Command (Comando)
