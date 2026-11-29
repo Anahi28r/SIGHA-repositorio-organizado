@@ -44,28 +44,6 @@ Propongo que ValidadorDocente, ValidadorAula y ValidadorCurso implementen la mis
 
 Mis ideas se complementan con las de los demás integrantes. Cuando dos propuestas se refieran a la misma clase u operación, las revisaremos juntas para acordar un solo diseño y evitar duplicaciones. Después podremos desarrollar y comprobar los cambios que adoptemos.
 
-TEMA 1: PRINCIPIOS SOLID
-
-Aporte general:
-Desde mi punto de vista, los principios SOLID permiten desarrollar programas preparados para incorporar nuevas funcionalidades. Estos principios ayudan a reducir la dependencia entre clases, reutilizar el código y evitar modificaciones innecesarias cuando aparecen nuevos requerimientos.
-
-Aporte específico: Abierto/Cerrado (OCP)
-Este principio establece que las clases deben estar abiertas para su extensión, pero cerradas para su modificación. Esto significa que podemos agregar nuevos comportamientos sin alterar innecesariamente el código que ya funciona.
-
-Aplicación en SIGHA:
-Propongo facilitar la incorporación de nuevos tipos de usuarios, como coordinadores académicos y administradores, mediante clases que extiendan los comportamientos existentes. Esto permitirá ampliar el sistema sin afectar las funciones de docentes y estudiantes.
-
-TEMA 2: PATRONES DE COMPORTAMIENTO
-
-Aporte general:
-Los patrones de comportamiento permiten mejorar la interacción entre los componentes de un programa. Considero que su principal beneficio es facilitar la comunicación entre objetos sin generar dependencias excesivas, permitiendo que las funcionalidades puedan ampliarse y modificarse con mayor facilidad.
-
-Aporte específico: Observer (Observador)
-Este patrón permite que un objeto notifique automáticamente a otros objetos suscritos cuando ocurre algún cambio importante.
-
-Aplicación en SIGHA:
-Mi propuesta consiste en implementar un sistema de notificaciones para informar a docentes y estudiantes cuando se modifique un horario académico, se cambie un aula o se actualice el día de una clase. Esto permitirá que los usuarios reciban información oportuna.
-
 
 
 
