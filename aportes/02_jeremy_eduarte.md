@@ -48,13 +48,13 @@ Mis ideas se complementan con las de los demás integrantes. Cuando dos propuest
 
 ## PRINCIPIOS SOLID
 
-Aporte general:
+## Aporte general:
 Desde mi punto de vista, los principios SOLID permiten desarrollar programas preparados para incorporar nuevas funcionalidades. Estos principios ayudan a reducir la dependencia entre clases, reutilizar el código y evitar modificaciones innecesarias cuando aparecen nuevos requerimientos.
 
-Aporte específico: Abierto/Cerrado (OCP)
+## Aporte específico: Abierto/Cerrado (OCP)
 Este principio establece que las clases deben estar abiertas para su extensión, pero cerradas para su modificación. Esto significa que podemos agregar nuevos comportamientos sin alterar innecesariamente el código que ya funciona.
 
-##Aplicación en SIGHA:
+## Aplicación en SIGHA:
 Propongo facilitar la incorporación de nuevos tipos de usuarios, como coordinadores académicos y administradores, mediante clases que extiendan los comportamientos existentes. Esto permitirá ampliar el sistema sin afectar las funciones de docentes y estudiantes.
 
 ## PATRONES DE COMPORTAMIENTO
