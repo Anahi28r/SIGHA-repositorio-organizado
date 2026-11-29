@@ -44,26 +44,28 @@ Propongo utilizar esta_ocupado() con distintos recursos. El docente buscaría su
 
 Mis ideas se complementan con las de los demás integrantes. Cuando dos propuestas se refieran a la misma clase u operación, las revisaremos juntas para acordar un solo diseño y evitar duplicaciones. Después podremos desarrollar y comprobar los cambios que adoptemos.
 
-TEMA 1: PRINCIPIOS SOLID
+## PRINCIPIOS SOLID
 
-Aporte general:
+ ## Aporte general:
 Los principios SOLID representan una guía para aplicar correctamente la programación orientada a objetos. Considero que su importancia se encuentra en mantener la coherencia entre las clases, aprovechar la herencia y garantizar que los objetos trabajen correctamente dentro del sistema.
 
-Aporte específico: Sustitución de Liskov (LSP)
+ ## Aporte específico:
+Sustitución de Liskov (LSP)
 Este principio indica que los objetos de una clase derivada deben poder sustituir a los de su clase base sin alterar el funcionamiento esperado del programa.
 
-Aplicación en SIGHA:
+ ## Aplicación en SIGHA:
 Mi propuesta consiste en garantizar que las clases Docente y Estudiante puedan utilizarse en las operaciones correspondientes a la clase Persona. Por ejemplo, ambas deberán cumplir correctamente con el comportamiento esperado del método mostrar(), evitando errores al consultar la información de los usuarios.
 
-TEMA 2: PATRONES DE COMPORTAMIENTO
+ ## PATRONES DE COMPORTAMIENTO
 
-Aporte general:
+ ## Aporte general:
 Desde mi punto de vista, los patrones de comportamiento ayudan a encontrar soluciones reutilizables para diferentes problemas de programación. Permiten organizar los algoritmos y definir distintas formas de realizar una operación sin tener que modificar constantemente la estructura principal del sistema.
 
-Aporte específico: Strategy (Estrategia)
+ ## Aporte específico:
+Strategy (Estrategia)
 Este patrón permite definir diferentes algoritmos para realizar una misma tarea y seleccionar el más adecuado según las necesidades del usuario.
 
-Aplicación en SIGHA:
+ ## Aplicación en SIGHA:
 Propongo implementar diferentes estrategias para consultar y organizar los horarios académicos. El sistema podrá mostrar los horarios por docente, curso, aula o día de la semana, utilizando una estrategia independiente para cada opción.
 
 
