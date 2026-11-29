@@ -44,7 +44,7 @@ Propongo un ServicioConsulta que reciba un objeto de consulta y utilice su méto
 
 Mis ideas se complementan con las de los demás integrantes. Cuando dos propuestas se refieran a la misma clase u operación, las revisaremos juntas para acordar un solo diseño y evitar duplicaciones. Después podremos desarrollar y comprobar los cambios que adoptemos.
 
-TEMA 1: PRINCIPIOS SOLID
+**PRINCIPIOS SOLID**
 
 Aporte general:
 Desde mi perspectiva, los principios SOLID son una herramienta fundamental para desarrollar software flexible y adaptable. Su utilización permite que los componentes del sistema sean más independientes y facilita la incorporación de nuevas tecnologías sin tener que reconstruir completamente el programa.
@@ -55,7 +55,7 @@ Este principio establece que los componentes de alto y bajo nivel deben depender
 Aplicación en SIGHA:
 Propongo utilizar una abstracción para gestionar el almacenamiento de los horarios académicos. Esto permitirá trabajar inicialmente con archivos y posteriormente incorporar una base de datos sin modificar la lógica principal del sistema.
 
-TEMA 2: PATRONES DE COMPORTAMIENTO
+**PATRONES DE COMPORTAMIENTO**
 
 Aporte general:
 Los patrones de comportamiento proporcionan alternativas para resolver problemas relacionados con la interacción, el acceso a la información y la ejecución de procesos dentro de un sistema. Considero que su aplicación ayuda a reducir la complejidad del código y permite reutilizar soluciones en diferentes funcionalidades.
