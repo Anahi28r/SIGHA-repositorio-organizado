@@ -43,3 +43,23 @@ Propongo utilizar consultar() tanto con una ConsultaPorCurso como con una Consul
 ## Relación con el trabajo del grupo
 
 Mis ideas se complementan con las de los demás integrantes. Cuando dos propuestas se refieran a la misma clase u operación, las revisaremos juntas para acordar un solo diseño y evitar duplicaciones. Después podremos desarrollar y comprobar los cambios que adoptemos.
+
+## Principios SOLID
+
+Considero que los principios SOLID son importantes en la programación orientada a objetos porque permiten desarrollar sistemas más organizados, comprensibles y fáciles de mantener. Su aplicación ayuda a distribuir correctamente las responsabilidades de las clases y evita que una modificación afecte innecesariamente a otras partes del sistema.
+
+## Aporte específico: Responsabilidad única (SRP)
+Este principio establece que una clase debe tener una sola responsabilidad y una única razón para cambiar. Su aplicación permite identificar errores con mayor facilidad y mantener una mejor organización del código.
+
+## Aplicación en SIGHA:
+Propongo separar el registro de horarios académicos del envío de notificaciones. Una clase se encargará de gestionar los horarios y otra de comunicar los cambios a los usuarios. Así, ambas funcionalidades podrán modificarse de manera independiente.
+
+## PATRONES DE COMPORTAMIENTO
+
+Considero que los patrones de comportamiento son importantes porque permiten organizar la comunicación y distribución de responsabilidades entre los objetos de un sistema. Su aplicación ayuda a resolver problemas relacionados con la ejecución de operaciones y evita concentrar demasiadas funciones en una sola clase.
+
+## Aporte específico: Chain of Responsibility (Cadena de responsabilidad)
+Este patrón permite que una solicitud pase por diferentes manejadores, donde cada uno realiza una comprobación y decide si el proceso puede continuar.
+
+## Aplicación en SIGHA:
+Propongo utilizar una cadena de validaciones para comprobar la disponibilidad de los docentes y detectar conflictos entre horarios, aulas y cursos antes de guardar un horario académico. Si alguna comprobación falla, el proceso se detendrá.
